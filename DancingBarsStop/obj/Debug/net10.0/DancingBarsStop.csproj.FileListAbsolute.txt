@@ -1,0 +1,14 @@
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\bin\Debug\net10.0\DancingBarsStop.exe
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\bin\Debug\net10.0\DancingBarsStop.deps.json
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\bin\Debug\net10.0\DancingBarsStop.runtimeconfig.json
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\bin\Debug\net10.0\DancingBarsStop.dll
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\bin\Debug\net10.0\DancingBarsStop.pdb
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.AssemblyInfoInputs.cache
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.AssemblyInfo.cs
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.csproj.CoreCompileInputs.cache
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.dll
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\refint\DancingBarsStop.dll
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.pdb
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\DancingBarsStop.genruntimeconfig.cache
+C:\Users\mcalchemist\source\repos\DancingBarsStop\DancingBarsStop\obj\Debug\net10.0\ref\DancingBarsStop.dll
